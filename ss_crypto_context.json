@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "CoinGecko /coins/markets",
-  "observed_at": "2026-12-06T23:22:18.052Z",
+  "observed_at": "2026-12-07T08:10:17.930Z",
   "universe_version": "fixed-v1-2026-10-15",
   "universe": [
     "ethereum",
@@ -24,21 +24,21 @@
       "status": "available",
       "values": {
         "USDT": {
-          "usd": 172569242345,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "usd": 172597791942,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         "USDC": {
-          "usd": 68824068923,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "usd": 68904685606,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         }
       },
       "method": "Actual market_cap USD fields; not inferred from global dominance"
     },
     "eth_btc": {
       "status": "available",
-      "ratio": 0.03101103896103896,
-      "relative_change_24h_pct": 0.38934998951341004,
-      "source_updated_at": "2026-12-06T23:21:51.000Z",
+      "ratio": 0.031125062364876104,
+      "relative_change_24h_pct": -2.2987193200279643,
+      "source_updated_at": "2026-12-07T08:09:55.000Z",
       "method": "ETH USD quote / BTC USD quote; relative rolling-24h return from same API batch; derived cross-rate, not an exchange ETH/BTC candle"
     },
     "breadth": {
@@ -50,66 +50,66 @@
       "observations": [
         {
           "id": "ethereum",
-          "return_24h_pct": 8.51126,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 7.03443,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "solana",
-          "return_24h_pct": 8.52124,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 4.82337,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "binancecoin",
-          "return_24h_pct": 8.36024,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 5.75587,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "ripple",
-          "return_24h_pct": 5.17995,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 5.96098,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "dogecoin",
-          "return_24h_pct": 11.0231,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 8.75407,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "cardano",
-          "return_24h_pct": 6.063,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 5.92761,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "chainlink",
-          "return_24h_pct": 3.87804,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 3.97284,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "avalanche-2",
-          "return_24h_pct": 6.95156,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 6.21684,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "polkadot",
-          "return_24h_pct": 3.39258,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 2.18885,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "uniswap",
-          "return_24h_pct": 8.34513,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 5.80257,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "litecoin",
-          "return_24h_pct": 7.43727,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 7.57985,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         },
         {
           "id": "near",
-          "return_24h_pct": 4.18107,
-          "source_updated_at": "2026-12-06T23:21:51.000Z"
+          "return_24h_pct": 0.63778,
+          "source_updated_at": "2026-12-07T08:09:55.000Z"
         }
       ],
-      "source_updated_at": "2026-12-06T23:21:51.000Z"
+      "source_updated_at": "2026-12-07T08:09:55.000Z"
     }
   }
 }

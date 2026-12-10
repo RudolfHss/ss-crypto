@@ -6,8 +6,8 @@
   "source_changed": false,
   "market": "BTC/USDT",
   "market_type": "spot",
-  "retrieved_at_utc": "2026-12-10T01:40:52.546677+00:00",
-  "collection_as_of_utc": "2026-12-10T01:40:43.521872+00:00",
+  "retrieved_at_utc": "2026-12-10T16:37:00.840500+00:00",
+  "collection_as_of_utc": "2026-12-10T16:36:51.939266+00:00",
   "timezone": "UTC; daily 00:00; weekly Monday 00:00",
   "requested_counts": {
     "4H": 1000,
@@ -22,42 +22,6 @@
   "ema200_minimum": 1000,
   "timeframes": {
     "4H": [
-      {
-        "open_time_utc": "2026-06-26T08:00:00+00:00",
-        "open_time_ms": 1782460800000,
-        "open": 60527.9,
-        "high": 60579.2,
-        "low": 59241.8,
-        "close": 59416.5,
-        "volume_base": 1383.16398319
-      },
-      {
-        "open_time_utc": "2026-06-26T12:00:00+00:00",
-        "open_time_ms": 1782475200000,
-        "open": 59416.5,
-        "high": 60505.0,
-        "low": 58500.0,
-        "close": 60325.2,
-        "volume_base": 2837.89647368
-      },
-      {
-        "open_time_utc": "2026-06-26T16:00:00+00:00",
-        "open_time_ms": 1782489600000,
-        "open": 60325.2,
-        "high": 60598.4,
-        "low": 59558.3,
-        "close": 59749.6,
-        "volume_base": 1279.21689055
-      },
-      {
-        "open_time_utc": "2026-06-26T20:00:00+00:00",
-        "open_time_ms": 1782504000000,
-        "open": 59751.4,
-        "high": 60129.7,
-        "low": 59567.4,
-        "close": 60104.2,
-        "volume_base": 596.31446029
-      },
       {
         "open_time_utc": "2026-06-27T00:00:00+00:00",
         "open_time_ms": 1782518400000,
@@ -9021,6 +8985,42 @@
         "low": 49224.1,
         "close": 50435.5,
         "volume_base": 2085.36638348
+      },
+      {
+        "open_time_utc": "2026-12-10T00:00:00+00:00",
+        "open_time_ms": 1796860800000,
+        "open": 50432.0,
+        "high": 50435.8,
+        "low": 48741.7,
+        "close": 48901.5,
+        "volume_base": 1772.13813967
+      },
+      {
+        "open_time_utc": "2026-12-10T04:00:00+00:00",
+        "open_time_ms": 1796875200000,
+        "open": 48901.4,
+        "high": 49049.6,
+        "low": 48394.2,
+        "close": 48476.7,
+        "volume_base": 1602.73936295
+      },
+      {
+        "open_time_utc": "2026-12-10T08:00:00+00:00",
+        "open_time_ms": 1796889600000,
+        "open": 48474.7,
+        "high": 48523.1,
+        "low": 47511.1,
+        "close": 48243.3,
+        "volume_base": 2899.08047913
+      },
+      {
+        "open_time_utc": "2026-12-10T12:00:00+00:00",
+        "open_time_ms": 1796904000000,
+        "open": 48239.9,
+        "high": 48824.9,
+        "low": 47213.4,
+        "close": 47246.5,
+        "volume_base": 3739.51475623
       }
     ],
     "1D": [

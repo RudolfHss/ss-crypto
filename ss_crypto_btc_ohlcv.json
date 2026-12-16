@@ -6,8 +6,8 @@
   "source_changed": false,
   "market": "BTC/USDT",
   "market_type": "spot",
-  "retrieved_at_utc": "2026-12-16T03:52:30.948147+00:00",
-  "collection_as_of_utc": "2026-12-16T03:52:22.947984+00:00",
+  "retrieved_at_utc": "2026-12-16T15:11:57.256554+00:00",
+  "collection_as_of_utc": "2026-12-16T15:11:48.560239+00:00",
   "timezone": "UTC; daily 00:00; weekly Monday 00:00",
   "requested_counts": {
     "4H": 1000,
@@ -22,33 +22,6 @@
   "ema200_minimum": 1000,
   "timeframes": {
     "4H": [
-      {
-        "open_time_utc": "2026-07-02T08:00:00+00:00",
-        "open_time_ms": 1782979200000,
-        "open": 60128.7,
-        "high": 61429.5,
-        "low": 60121.9,
-        "close": 61351.9,
-        "volume_base": 2458.07214827
-      },
-      {
-        "open_time_utc": "2026-07-02T12:00:00+00:00",
-        "open_time_ms": 1782993600000,
-        "open": 61351.9,
-        "high": 62209.2,
-        "low": 61153.2,
-        "close": 61606.8,
-        "volume_base": 4443.74792076
-      },
-      {
-        "open_time_utc": "2026-07-02T16:00:00+00:00",
-        "open_time_ms": 1783008000000,
-        "open": 61606.9,
-        "high": 61949.9,
-        "low": 61129.0,
-        "close": 61482.7,
-        "volume_base": 1140.82572049
-      },
       {
         "open_time_utc": "2026-07-02T20:00:00+00:00",
         "open_time_ms": 1783022400000,
@@ -9021,6 +8994,33 @@
         "low": 44169.8,
         "close": 44304.0,
         "volume_base": 1922.37998859
+      },
+      {
+        "open_time_utc": "2026-12-16T00:00:00+00:00",
+        "open_time_ms": 1797379200000,
+        "open": 44306.4,
+        "high": 44973.0,
+        "low": 44130.0,
+        "close": 44831.9,
+        "volume_base": 1555.40325196
+      },
+      {
+        "open_time_utc": "2026-12-16T04:00:00+00:00",
+        "open_time_ms": 1797393600000,
+        "open": 44832.0,
+        "high": 45241.6,
+        "low": 43931.9,
+        "close": 44574.7,
+        "volume_base": 2293.96161842
+      },
+      {
+        "open_time_utc": "2026-12-16T08:00:00+00:00",
+        "open_time_ms": 1797408000000,
+        "open": 44574.8,
+        "high": 44596.6,
+        "low": 43400.0,
+        "close": 43970.5,
+        "volume_base": 2499.74080892
       }
     ],
     "1D": [

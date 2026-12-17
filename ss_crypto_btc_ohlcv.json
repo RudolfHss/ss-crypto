@@ -6,8 +6,8 @@
   "source_changed": false,
   "market": "BTC/USDT",
   "market_type": "spot",
-  "retrieved_at_utc": "2026-12-17T03:06:26.509284+00:00",
-  "collection_as_of_utc": "2026-12-17T03:06:18.244275+00:00",
+  "retrieved_at_utc": "2026-12-17T10:22:06.197700+00:00",
+  "collection_as_of_utc": "2026-12-17T10:21:57.356066+00:00",
   "timezone": "UTC; daily 00:00; weekly Monday 00:00",
   "requested_counts": {
     "4H": 1000,
@@ -22,24 +22,6 @@
   "ema200_minimum": 1000,
   "timeframes": {
     "4H": [
-      {
-        "open_time_utc": "2026-07-03T08:00:00+00:00",
-        "open_time_ms": 1783065600000,
-        "open": 61756.2,
-        "high": 62100.0,
-        "low": 61516.6,
-        "close": 62018.4,
-        "volume_base": 792.02483401
-      },
-      {
-        "open_time_utc": "2026-07-03T12:00:00+00:00",
-        "open_time_ms": 1783080000000,
-        "open": 62018.4,
-        "high": 62407.0,
-        "low": 61700.0,
-        "close": 61929.8,
-        "volume_base": 1626.14444856
-      },
       {
         "open_time_utc": "2026-07-03T16:00:00+00:00",
         "open_time_ms": 1783094400000,
@@ -9021,6 +9003,24 @@
         "low": 43708.7,
         "close": 44040.3,
         "volume_base": 2134.2054956
+      },
+      {
+        "open_time_utc": "2026-12-17T00:00:00+00:00",
+        "open_time_ms": 1797465600000,
+        "open": 44040.7,
+        "high": 45375.9,
+        "low": 43862.8,
+        "close": 45106.4,
+        "volume_base": 1944.66805154
+      },
+      {
+        "open_time_utc": "2026-12-17T04:00:00+00:00",
+        "open_time_ms": 1797480000000,
+        "open": 45107.7,
+        "high": 45344.6,
+        "low": 44923.0,
+        "close": 45219.6,
+        "volume_base": 1354.08714978
       }
     ],
     "1D": [

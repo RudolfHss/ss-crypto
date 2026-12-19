@@ -3,15 +3,15 @@
   "source": "CoinGecko /global",
   "endpoint": "https://api.coingecko.com/api/v3/global",
   "methodology": "CoinGecko snapshot; dominance in percent; TOTAL in USD; TOTAL2 excludes BTC; TOTAL3 excludes BTC and ETH. Not TradingView CRYPTOCAP OHLC candles.",
-  "observed_at": "2026-12-19T18:25:50.706Z",
-  "source_updated_at": "2026-12-19T18:16:51.000Z",
+  "observed_at": "2026-12-19T22:08:42.498Z",
+  "source_updated_at": "2026-12-19T22:07:28.000Z",
   "values": {
-    "BTC.D": 53.37290293247244,
-    "ETH.D": 10.669204943752412,
-    "USDT.D": 9.653587982662447,
-    "USDC.D": 3.9397489062455557,
-    "TOTAL": 1743315477148.9763,
-    "TOTAL2": 812857399723.4844,
-    "TOTAL3": 626859498650.3047
+    "BTC.D": 53.3877233311708,
+    "ETH.D": 10.729366569937996,
+    "USDT.D": 9.58662658411821,
+    "USDC.D": 3.908977233841625,
+    "TOTAL": 1767088208867.0513,
+    "TOTAL2": 823680044899.3683,
+    "TOTAL3": 634082673355.8707
   }
 }

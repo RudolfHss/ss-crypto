@@ -6,8 +6,8 @@
   "source_changed": false,
   "market": "BTC/USDT",
   "market_type": "spot",
-  "retrieved_at_utc": "2026-12-20T23:20:45.976175+00:00",
-  "collection_as_of_utc": "2026-12-20T23:20:37.192451+00:00",
+  "retrieved_at_utc": "2026-12-21T02:29:44.200951+00:00",
+  "collection_as_of_utc": "2026-12-21T02:29:35.536153+00:00",
   "timezone": "UTC; daily 00:00; weekly Monday 00:00",
   "requested_counts": {
     "4H": 1000,
@@ -17,20 +17,11 @@
   "actual_counts": {
     "4H": 1000,
     "1D": 1000,
-    "1W": 466
+    "1W": 467
   },
   "ema200_minimum": 1000,
   "timeframes": {
     "4H": [
-      {
-        "open_time_utc": "2026-07-07T04:00:00+00:00",
-        "open_time_ms": 1783396800000,
-        "open": 63191.0,
-        "high": 63448.8,
-        "low": 62800.2,
-        "close": 63087.3,
-        "volume_base": 892.63289794
-      },
       {
         "open_time_utc": "2026-07-07T08:00:00+00:00",
         "open_time_ms": 1783411200000,
@@ -9021,18 +9012,18 @@
         "low": 46330.4,
         "close": 46874.2,
         "volume_base": 486.45953225
+      },
+      {
+        "open_time_utc": "2026-12-20T20:00:00+00:00",
+        "open_time_ms": 1797796800000,
+        "open": 46877.8,
+        "high": 46958.0,
+        "low": 45714.2,
+        "close": 46447.5,
+        "volume_base": 1014.36188917
       }
     ],
     "1D": [
-      {
-        "open_time_utc": "2024-03-25T00:00:00+00:00",
-        "open_time_ms": 1711324800000,
-        "open": 67211.9,
-        "high": 71142.0,
-        "low": 66374.5,
-        "close": 69869.8,
-        "volume_base": 16888.60361696
-      },
       {
         "open_time_utc": "2024-03-26T00:00:00+00:00",
         "open_time_ms": 1711411200000,
@@ -18023,6 +18014,15 @@
         "low": 45714.2,
         "close": 47075.1,
         "volume_base": 7300.0811595
+      },
+      {
+        "open_time_utc": "2026-12-20T00:00:00+00:00",
+        "open_time_ms": 1797724800000,
+        "open": 47075.2,
+        "high": 47445.1,
+        "low": 45714.2,
+        "close": 46447.5,
+        "volume_base": 5264.85229514
       }
     ],
     "1W": [
@@ -22219,6 +22219,15 @@
         "low": 45650.0,
         "close": 47599.7,
         "volume_base": 81882.92453852
+      },
+      {
+        "open_time_utc": "2026-12-14T00:00:00+00:00",
+        "open_time_ms": 1797206400000,
+        "open": 47599.7,
+        "high": 48029.4,
+        "low": 42511.6,
+        "close": 46447.5,
+        "volume_base": 75992.56466369
       }
     ]
   },

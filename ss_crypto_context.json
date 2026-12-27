@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "CoinGecko /coins/markets",
-  "observed_at": "2026-12-27T14:37:16.519Z",
+  "observed_at": "2026-12-27T19:46:52.645Z",
   "universe_version": "fixed-v1-2026-10-15",
   "universe": [
     "ethereum",
@@ -24,92 +24,92 @@
       "status": "available",
       "values": {
         "USDT": {
-          "usd": 169842614923,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "usd": 169840785369,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         "USDC": {
-          "usd": 69344251050,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "usd": 69325638250,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         }
       },
       "method": "Actual market_cap USD fields; not inferred from global dominance"
     },
     "eth_btc": {
       "status": "available",
-      "ratio": 0.03202856052541726,
-      "relative_change_24h_pct": 0.2990958627368867,
-      "source_updated_at": "2026-12-27T14:36:51.000Z",
+      "ratio": 0.03205172173150161,
+      "relative_change_24h_pct": 0.3430241640700382,
+      "source_updated_at": "2026-12-27T19:45:52.000Z",
       "method": "ETH USD quote / BTC USD quote; relative rolling-24h return from same API batch; derived cross-rate, not an exchange ETH/BTC candle"
     },
     "breadth": {
       "status": "available",
-      "advancing": 8,
+      "advancing": 10,
       "denominator": 12,
-      "positive_pct": 66.66666666666666,
+      "positive_pct": 83.33333333333334,
       "coverage": 12,
       "observations": [
         {
           "id": "ethereum",
-          "return_24h_pct": 1.18243,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 1.87171,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "solana",
-          "return_24h_pct": 0.56009,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 1.45539,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "binancecoin",
-          "return_24h_pct": 0.84645,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 1.04991,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "ripple",
-          "return_24h_pct": -0.17109,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 0.11951,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "dogecoin",
-          "return_24h_pct": -1.41967,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": -0.18253,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "cardano",
-          "return_24h_pct": -0.41425,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": -0.74645,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "chainlink",
-          "return_24h_pct": 0.92143,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 1.22396,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "avalanche-2",
-          "return_24h_pct": 1.41397,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 1.06859,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "polkadot",
-          "return_24h_pct": 0.05319,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 0.18837,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "uniswap",
-          "return_24h_pct": 4.68138,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 3.71919,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "litecoin",
-          "return_24h_pct": 1.23143,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 1.33753,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         },
         {
           "id": "near",
-          "return_24h_pct": -1.33643,
-          "source_updated_at": "2026-12-27T14:36:51.000Z"
+          "return_24h_pct": 0.77528,
+          "source_updated_at": "2026-12-27T19:45:52.000Z"
         }
       ],
-      "source_updated_at": "2026-12-27T14:36:51.000Z"
+      "source_updated_at": "2026-12-27T19:45:52.000Z"
     }
   }
 }

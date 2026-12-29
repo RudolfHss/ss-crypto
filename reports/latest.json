@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-28T17:07:51.406340+00:00",
-  "report_date": "2026-12-28",
+  "generated_at_utc": "2026-12-29T15:21:06.408389+00:00",
+  "report_date": "2026-12-29",
   "test_report": false,
   "data_status": "friss",
   "historical_summary_only": false,
@@ -14,45 +14,45 @@
     "status": "friss",
     "exchange": "OKX",
     "market": "BTC/USDT spot",
-    "retrieved_at_utc": "2026-12-28T17:07:50.931910+00:00",
-    "age_seconds": 0.47443,
+    "retrieved_at_utc": "2026-12-29T15:21:05.894336+00:00",
+    "age_seconds": 0.514053,
     "timeframes": {
       "4H": {
         "status": "friss",
         "reasons": [],
         "count": 1000,
-        "last_close_utc": "2026-12-28T16:00:00+00:00",
-        "expected_close_utc": "2026-12-28T16:00:00+00:00",
-        "expected_at_collection_utc": "2026-12-28T16:00:00+00:00",
+        "last_close_utc": "2026-12-29T12:00:00+00:00",
+        "expected_close_utc": "2026-12-29T12:00:00+00:00",
+        "expected_at_collection_utc": "2026-12-29T12:00:00+00:00",
         "indicators": {
-          "close": 48555.9,
-          "change_pct": 0.845922830570367,
-          "ema20": 48938.211330638784,
-          "ema50": 48235.12586362307,
-          "ema200": 51463.889478793506,
+          "close": 48281.8,
+          "change_pct": -0.4741114532959001,
+          "ema20": 48839.48976907852,
+          "ema50": 48319.902889475954,
+          "ema200": 51329.57207566398,
           "ema200_samples": 1000,
           "ema200_seed_weight": 4.58523892146475e-05,
           "ema_order": "vegyes EMA-sorrend",
-          "rsi14": 47.87436663938808,
-          "atr14": 833.9925381836103,
-          "macd": 147.75404511419038,
-          "macd_signal": 415.80844409619306,
-          "macd_hist": -268.0543989820027,
-          "rvol20": 1.0400714083154343,
+          "rsi14": 45.161132081629646,
+          "atr14": 785.1422293906695,
+          "macd": 22.04455868397781,
+          "macd_signal": 188.26605034541294,
+          "macd_hist": -166.22149166143512,
+          "rvol20": 1.0983585718744449,
           "structure": {
-            "state": "vegyes / sávos",
+            "state": "eső (LH/LL)",
             "left": 2,
             "right": 2,
             "highs": [
               {
-                "price": 49745.1,
-                "pivot_at": "2026-12-26T16:00:00+00:00",
-                "confirmed_at": "2026-12-27T04:00:00+00:00"
-              },
-              {
                 "price": 50436.0,
                 "pivot_at": "2026-12-27T16:00:00+00:00",
                 "confirmed_at": "2026-12-28T04:00:00+00:00"
+              },
+              {
+                "price": 49318.7,
+                "pivot_at": "2026-12-29T00:00:00+00:00",
+                "confirmed_at": "2026-12-29T12:00:00+00:00"
               }
             ],
             "lows": [
@@ -75,24 +75,24 @@
         "status": "friss",
         "reasons": [],
         "count": 1000,
-        "last_close_utc": "2026-12-28T00:00:00+00:00",
-        "expected_close_utc": "2026-12-28T00:00:00+00:00",
-        "expected_at_collection_utc": "2026-12-28T00:00:00+00:00",
+        "last_close_utc": "2026-12-29T00:00:00+00:00",
+        "expected_close_utc": "2026-12-29T00:00:00+00:00",
+        "expected_at_collection_utc": "2026-12-29T00:00:00+00:00",
         "indicators": {
-          "close": 49282.7,
-          "change_pct": -0.1307065041177613,
-          "ema20": 48784.04151226814,
-          "ema50": 55248.98479994324,
-          "ema200": 67829.32289278036,
+          "close": 49017.7,
+          "change_pct": -0.537714045699611,
+          "ema20": 48806.294701575935,
+          "ema50": 55004.62069014154,
+          "ema200": 67642.16490493271,
           "ema200_samples": 1000,
           "ema200_seed_weight": 4.58523892146475e-05,
           "ema_order": "vegyes EMA-sorrend",
-          "rsi14": 47.53340491789035,
-          "atr14": 2665.336211006327,
-          "macd": -1774.1691191991995,
-          "macd_signal": -2940.8216546071076,
-          "macd_hist": 1166.652535407908,
-          "rvol20": 0.4261310028915203,
+          "rsi14": 46.787204496771395,
+          "atr14": 2600.8336245058754,
+          "macd": -1570.9012087095762,
+          "macd_signal": -2666.8375654276015,
+          "macd_hist": 1095.9363567180253,
+          "rvol20": 0.6800733893954449,
           "structure": {
             "state": "emelkedő (HH/HL)",
             "left": 2,
@@ -182,17 +182,17 @@
     },
     "reasons": [],
     "levels": {
-      "seven_day_low": 44464.2,
+      "seven_day_low": 44636.3,
       "seven_day_high": 50710.4,
-      "ema20": 48784.04151226814,
-      "ema50": 55248.98479994324
+      "ema20": 48806.294701575935,
+      "ema50": 55004.62069014154
     },
     "scenario_range": {
       "lower": 47680.0,
-      "upper": 50710.4,
+      "upper": 50436.0,
       "last_two_closes": [
-        48148.6,
-        48555.9
+        48511.8,
+        48281.8
       ],
       "method": "20 closed 4H bars preceding the last two confirmation bars"
     }
@@ -205,26 +205,26 @@
       "source": "CoinGecko /global",
       "endpoint": "https://api.coingecko.com/api/v3/global",
       "methodology": "CoinGecko snapshot; dominance in percent; TOTAL in USD; TOTAL2 excludes BTC; TOTAL3 excludes BTC and ETH. Not TradingView CRYPTOCAP OHLC candles.",
-      "observed_at": "2026-12-28T17:07:51.139Z",
-      "source_updated_at": "2026-12-28T17:02:40.000Z",
+      "observed_at": "2026-12-29T15:21:06.192Z",
+      "source_updated_at": "2026-12-29T15:16:32.000Z",
       "values": {
-        "BTC.D": 54.42949699255391,
-        "ETH.D": 10.529341342377144,
-        "USDT.D": 9.44978025875209,
-        "USDC.D": 3.8541390935728503,
-        "TOTAL": 1795188858965.9275,
-        "TOTAL2": 818076592964.4053,
-        "TOTAL3": 629055030263.5574
+        "BTC.D": 54.202391178401086,
+        "ETH.D": 10.560002732885184,
+        "USDT.D": 9.462286214561235,
+        "USDC.D": 3.8767662623131027,
+        "TOTAL": 1786192391438.4612,
+        "TOTAL2": 818033404232.1493,
+        "TOTAL3": 629411438881.6606
       }
     },
-    "source_age_seconds": 311.40634,
-    "observation_age_seconds": 0.26734,
-    "history_count": 265,
+    "source_age_seconds": 274.408389,
+    "observation_age_seconds": 0.216389,
+    "history_count": 268,
     "change_24h": null
   },
   "context": {
     "status": "friss",
-    "observed_at": "2026-12-28T17:07:51.397Z",
+    "observed_at": "2026-12-29T15:21:06.396Z",
     "universe_version": "fixed-v1-2026-10-15",
     "components": {
       "stablecoin_caps": {
@@ -233,12 +233,12 @@
           "status": "available",
           "values": {
             "USDT": {
-              "usd": 169800585176,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "usd": 169219397100,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             "USDC": {
-              "usd": 69301173067,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "usd": 69332002278,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             }
           },
           "method": "Actual market_cap USD fields; not inferred from global dominance"
@@ -249,9 +249,9 @@
         "status": "friss",
         "data": {
           "status": "available",
-          "ratio": 0.03181492463553249,
-          "relative_change_24h_pct": -0.45089816178931486,
-          "source_updated_at": "2026-12-28T17:06:53.000Z",
+          "ratio": 0.03205213751372858,
+          "relative_change_24h_pct": 1.0963681785948864,
+          "source_updated_at": "2026-12-29T15:20:56.000Z",
           "method": "ETH USD quote / BTC USD quote; relative rolling-24h return from same API batch; derived cross-rate, not an exchange ETH/BTC candle"
         },
         "reasons": []
@@ -260,73 +260,73 @@
         "status": "friss",
         "data": {
           "status": "available",
-          "advancing": 0,
+          "advancing": 7,
           "denominator": 12,
-          "positive_pct": 0,
+          "positive_pct": 58.333333333333336,
           "coverage": 12,
           "observations": [
             {
               "id": "ethereum",
-              "return_24h_pct": -3.17712,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": 0.53682,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "solana",
-              "return_24h_pct": -2.56809,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": 1.15804,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "binancecoin",
-              "return_24h_pct": -2.19754,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": 0.31757,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "ripple",
-              "return_24h_pct": -5.18288,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": -1.39037,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "dogecoin",
-              "return_24h_pct": -2.77134,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": -1.92896,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "cardano",
-              "return_24h_pct": -2.7804,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": 0.02157,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "chainlink",
-              "return_24h_pct": -4.99671,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": 0.6915,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "avalanche-2",
-              "return_24h_pct": -3.66449,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": -0.16344,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "polkadot",
-              "return_24h_pct": -4.36303,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": -0.20018,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "uniswap",
-              "return_24h_pct": -2.84566,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": 3.54551,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "litecoin",
-              "return_24h_pct": -6.36309,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": -0.88978,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             },
             {
               "id": "near",
-              "return_24h_pct": -3.3966,
-              "source_updated_at": "2026-12-28T17:06:53.000Z"
+              "return_24h_pct": 4.54532,
+              "source_updated_at": "2026-12-29T15:20:56.000Z"
             }
           ],
-          "source_updated_at": "2026-12-28T17:06:53.000Z"
+          "source_updated_at": "2026-12-29T15:20:56.000Z"
         },
         "reasons": []
       }
@@ -336,20 +336,20 @@
   "source_changed": false,
   "previous_report_comparison": {
     "available": true,
-    "baseline_at": "2026-12-27T13:50:35.508724+00:00",
+    "baseline_at": "2026-12-28T17:07:51.406340+00:00",
     "level_changes": {
-      "seven_day_low": 0.0,
+      "seven_day_low": 172.10000000000582,
       "seven_day_high": 0.0,
-      "ema20": 52.49036712967063,
-      "ema50": -243.5218285691153
+      "ema20": 22.253189307797584,
+      "ema50": -244.36410980169603
     },
     "reason": "Azonos tőzsde, az előző jelentéshez mért USDT-szintváltozás. Volumeneket nem vonunk össze."
   },
   "scenarios": [
     {
       "name": "Emelkedő",
-      "confirmation": "Két egymást követő lezárt 4H zárás 50 710.40 USDT felett és a második gyertyán RVOL20 legalább 1,20.",
-      "invalidation": "Következő lezárt 4H zárás 50 710.40 USDT alatt.",
+      "confirmation": "Két egymást követő lezárt 4H zárás 50 436.00 USDT felett és a második gyertyán RVOL20 legalább 1,20.",
+      "invalidation": "Következő lezárt 4H zárás 50 436.00 USDT alatt.",
       "condition_observed": false,
       "evaluation": "feltétel nem teljesül",
       "trade_signal": false
@@ -364,7 +364,7 @@
     },
     {
       "name": "Oldalazó",
-      "confirmation": "Az utolsó két lezárt 4H zárás a 47 680.00 - 50 710.40 USDT sávban és RVOL20 1,20 alatt.",
+      "confirmation": "Az utolsó két lezárt 4H zárás a 47 680.00 - 50 436.00 USDT sávban és RVOL20 1,20 alatt.",
       "invalidation": "Lezárt 4H zárás a sávon kívül; az irány megerősítése külön szükséges.",
       "condition_observed": true,
       "evaluation": "lezárt gyertyás feltétel teljesül",
@@ -372,8 +372,8 @@
     }
   ],
   "provenance": {
-    "code_commit": "5053cf14736ea08b47dbcfea365e7edd0afc6d33",
-    "run_url": "https://github.com/RudolfHss/ss-crypto/actions/runs/52343910470",
+    "code_commit": "adca649166744fa2207590e34bc9db01e7468ae0",
+    "run_url": "https://github.com/RudolfHss/ss-crypto/actions/runs/52551040419",
     "data_mode": "live provider snapshots",
     "collection_failures": []
   },
@@ -389,7 +389,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Készült: 2026.12.28. 18:07:51 (Europe/Budapest).",
+      "text": "Készült: 2026.12.29. 16:21:06 (Europe/Budapest).",
       "keep_with_next": false
     },
     {
@@ -424,7 +424,7 @@
     },
     {
       "type": "paragraph",
-      "text": "BTC-lekérés: 2026.12.28. 18:07:50 Budapest; tőzsde: OKX.",
+      "text": "BTC-lekérés: 2026.12.29. 16:21:05 Budapest; tőzsde: OKX.",
       "keep_with_next": false
     },
     {
@@ -434,12 +434,12 @@
     },
     {
       "type": "paragraph",
-      "text": "1D: utolsó lezárt gyertya 2026.12.28. 01:00:00; elvárt zárás 2026.12.28. 01:00:00 Budapest. Állapot: friss.",
+      "text": "1D: utolsó lezárt gyertya 2026.12.29. 01:00:00; elvárt zárás 2026.12.29. 01:00:00 Budapest. Állapot: friss.",
       "keep_with_next": false
     },
     {
       "type": "paragraph",
-      "text": "4H: utolsó lezárt gyertya 2026.12.28. 17:00:00; elvárt zárás 2026.12.28. 17:00:00 Budapest. Állapot: friss.",
+      "text": "4H: utolsó lezárt gyertya 2026.12.29. 13:00:00; elvárt zárás 2026.12.29. 13:00:00 Budapest. Állapot: friss.",
       "keep_with_next": false
     },
     {
@@ -458,12 +458,12 @@
     },
     {
       "type": "paragraph",
-      "text": "Napos trend: csúcs-mélypont szerkezet emelkedő (HH/HL); külön EMA-sorrend: vegyes EMA-sorrend. Utolsó záróár 49 282.70 USDT; előző gyertyához képest -0.13%. RSI14 47.53, MACD-hisztogram 1 166.65; RVOL20 0.43.",
+      "text": "Napos trend: csúcs-mélypont szerkezet emelkedő (HH/HL); külön EMA-sorrend: vegyes EMA-sorrend. Utolsó záróár 49 017.70 USDT; előző gyertyához képest -0.54%. RSI14 46.79, MACD-hisztogram 1 095.94; RVOL20 0.68.",
       "keep_with_next": false
     },
     {
       "type": "paragraph",
-      "text": "4H megerősítés: csúcs-mélypont szerkezet vegyes / sávos; külön EMA-sorrend: vegyes EMA-sorrend. Utolsó záróár 48 555.90 USDT; előző gyertyához képest +0.85%. RSI14 47.87, MACD-hisztogram -268.05; RVOL20 1.04.",
+      "text": "4H megerősítés: csúcs-mélypont szerkezet eső (LH/LL); külön EMA-sorrend: vegyes EMA-sorrend. Utolsó záróár 48 281.80 USDT; előző gyertyához képest -0.47%. RSI14 45.16, MACD-hisztogram -166.22; RVOL20 1.10.",
       "keep_with_next": false
     },
     {
@@ -478,50 +478,50 @@
         [
           "Záróár (USDT)",
           "49 282.70",
-          "49 282.70",
-          "48 555.90"
+          "49 017.70",
+          "48 281.80"
         ],
         [
           "EMA20",
           "64 518.62",
-          "48 784.04",
-          "48 938.21"
+          "48 806.29",
+          "48 839.49"
         ],
         [
           "EMA50",
           "72 284.19",
-          "55 248.98",
-          "48 235.13"
+          "55 004.62",
+          "48 319.90"
         ],
         [
           "EMA200 (1000+ minta)",
           "nem elérhető",
-          "67 829.32",
-          "51 463.89"
+          "67 642.16",
+          "51 329.57"
         ],
         [
           "RSI14",
           "31.31",
-          "47.53",
-          "47.87"
+          "46.79",
+          "45.16"
         ],
         [
           "MACD-hisztogram",
           "-3 365.60",
-          "1 166.65",
-          "-268.05"
+          "1 095.94",
+          "-166.22"
         ],
         [
           "ATR14 (USDT)",
           "7 551.53",
-          "2 665.34",
-          "833.99"
+          "2 600.83",
+          "785.14"
         ],
         [
           "RVOL20",
           "1.10",
-          "0.43",
-          "1.04"
+          "0.68",
+          "1.10"
         ]
       ],
       "widths": null
@@ -553,7 +553,7 @@
     },
     {
       "type": "paragraph",
-      "text": "4H utolsó megerősített csúcs: 50 436.00 USDT; csak 2026.12.28. 05:00:00 Budapest után volt ismert.",
+      "text": "4H utolsó megerősített csúcs: 49 318.70 USDT; csak 2026.12.29. 13:00:00 Budapest után volt ismert.",
       "keep_with_next": false
     },
     {
@@ -572,7 +572,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Referenciajelentés: 2026.12.27. 14:50:35 Budapest.",
+      "text": "Referenciajelentés: 2026.12.28. 18:07:51 Budapest.",
       "keep_with_next": false
     },
     {
@@ -585,8 +585,8 @@
         ],
         [
           "7 lezárt napi gyertya minimuma",
-          "44 464.20",
-          "0.00"
+          "44 636.30",
+          "172.10"
         ],
         [
           "7 lezárt napi gyertya maximuma",
@@ -595,13 +595,13 @@
         ],
         [
           "Napi EMA20",
-          "48 784.04",
-          "52.49"
+          "48 806.29",
+          "22.25"
         ],
         [
           "Napi EMA50",
-          "55 248.98",
-          "-243.52"
+          "55 004.62",
+          "-244.36"
         ]
       ],
       "widths": [
@@ -616,7 +616,7 @@
     },
     {
       "type": "paragraph",
-      "text": "CoinGecko forrásidő: 2026.12.28. 18:02:40; lekérés: 2026.12.28. 18:07:51 Budapest. A hét mutató részben algebrailag összefügg, nem hét független jel.",
+      "text": "CoinGecko forrásidő: 2026.12.29. 16:16:32; lekérés: 2026.12.29. 16:21:06 Budapest. A hét mutató részben algebrailag összefügg, nem hét független jel.",
       "keep_with_next": false
     },
     {
@@ -629,37 +629,37 @@
         ],
         [
           "BTC.D",
-          "54.43 %",
+          "54.20 %",
           "nincs referencia"
         ],
         [
           "ETH.D",
-          "10.53 %",
+          "10.56 %",
           "nincs referencia"
         ],
         [
           "USDT.D",
-          "9.45 %",
+          "9.46 %",
           "nincs referencia"
         ],
         [
           "USDC.D",
-          "3.85 %",
+          "3.88 %",
           "nincs referencia"
         ],
         [
           "TOTAL",
-          "1 795 188 858 965.93 USD",
+          "1 786 192 391 438.46 USD",
           "nincs referencia"
         ],
         [
           "TOTAL2",
-          "818 076 592 964.41 USD",
+          "818 033 404 232.15 USD",
           "nincs referencia"
         ],
         [
           "TOTAL3",
-          "629 055 030 263.56 USD",
+          "629 411 438 881.66 USD",
           "nincs referencia"
         ]
       ],
@@ -671,22 +671,22 @@
     },
     {
       "type": "paragraph",
-      "text": "ETH/BTC relatív erő: 0.031815 BTC/ETH; gördülő 24h relatív változás -0.451%. USD-jegyzésekből származtatott keresztárfolyam, nem tőzsdei ETH/BTC-gyertya.",
+      "text": "ETH/BTC relatív erő: 0.032052 BTC/ETH; gördülő 24h relatív változás 1.096%. USD-jegyzésekből származtatott keresztárfolyam, nem tőzsdei ETH/BTC-gyertya.",
       "keep_with_next": false
     },
     {
       "type": "paragraph",
-      "text": "USDT: 169 800 585 176.00 USD; forrásidő 2026.12.28. 18:06:53 Budapest. A kapitalizáció önmagában nem bizonyít tőkeáramlást.",
+      "text": "USDT: 169 219 397 100.00 USD; forrásidő 2026.12.29. 16:20:56 Budapest. A kapitalizáció önmagában nem bizonyít tőkeáramlást.",
       "keep_with_next": false
     },
     {
       "type": "paragraph",
-      "text": "USDC: 69 301 173 067.00 USD; forrásidő 2026.12.28. 18:06:53 Budapest. A kapitalizáció önmagában nem bizonyít tőkeáramlást.",
+      "text": "USDC: 69 332 002 278.00 USD; forrásidő 2026.12.29. 16:20:56 Budapest. A kapitalizáció önmagában nem bizonyít tőkeáramlást.",
       "keep_with_next": false
     },
     {
       "type": "paragraph",
-      "text": "Rögzített altcoin-univerzum részvétele: 0/12 pozitív gördülő 24h USD-hozam, 0.00%; teljes lefedettség 12/12. Univerzum: ethereum, solana, binancecoin, ripple, dogecoin, cardano, chainlink, avalanche-2, polkadot, uniswap, litecoin, near. A sorozat 2026.10.15-től épül; nincs visszamenőleg kitalált univerzum.",
+      "text": "Rögzített altcoin-univerzum részvétele: 7/12 pozitív gördülő 24h USD-hozam, 58.33%; teljes lefedettség 12/12. Univerzum: ethereum, solana, binancecoin, ripple, dogecoin, cardano, chainlink, avalanche-2, polkadot, uniswap, litecoin, near. A sorozat 2026.10.15-től épül; nincs visszamenőleg kitalált univerzum.",
       "keep_with_next": false
     },
     {
@@ -705,12 +705,12 @@
     },
     {
       "type": "paragraph",
-      "text": "Megerősítés: Két egymást követő lezárt 4H zárás 50 710.40 USDT felett és a második gyertyán RVOL20 legalább 1,20.",
+      "text": "Megerősítés: Két egymást követő lezárt 4H zárás 50 436.00 USDT felett és a második gyertyán RVOL20 legalább 1,20.",
       "keep_with_next": true
     },
     {
       "type": "paragraph",
-      "text": "Érvénytelenítés: Következő lezárt 4H zárás 50 710.40 USDT alatt.",
+      "text": "Érvénytelenítés: Következő lezárt 4H zárás 50 436.00 USDT alatt.",
       "keep_with_next": false
     },
     {
@@ -735,7 +735,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Megerősítés: Az utolsó két lezárt 4H zárás a 47 680.00 - 50 710.40 USDT sávban és RVOL20 1,20 alatt.",
+      "text": "Megerősítés: Az utolsó két lezárt 4H zárás a 47 680.00 - 50 436.00 USDT sávban és RVOL20 1,20 alatt.",
       "keep_with_next": true
     },
     {
@@ -794,9 +794,9 @@
     },
     {
       "type": "paragraph",
-      "text": "Adateredet: {\"code_commit\": \"5053cf14736ea08b47dbcfea365e7edd0afc6d33\", \"collection_failures\": [], \"data_mode\": \"live provider snapshots\", \"run_url\": \"https://github.com/RudolfHss/ss-crypto/actions/runs/52343910470\"}",
+      "text": "Adateredet: {\"code_commit\": \"adca649166744fa2207590e34bc9db01e7468ae0\", \"collection_failures\": [], \"data_mode\": \"live provider snapshots\", \"run_url\": \"https://github.com/RudolfHss/ss-crypto/actions/runs/52551040419\"}",
       "keep_with_next": false
     }
   ],
-  "content_sha256": "25145fcae99025e63b34f5c0ee88ca27b32e59e108ca7e29059da59b63d0a83d"
+  "content_sha256": "212b4fe7225eaf288d508a2aeceab4ee612519c6f7a807bc93c22f141dd7290c"
 }

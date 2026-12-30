@@ -6,8 +6,8 @@
   "source_changed": false,
   "market": "BTC/USDT",
   "market_type": "spot",
-  "retrieved_at_utc": "2026-12-30T16:28:16.181534+00:00",
-  "collection_as_of_utc": "2026-12-30T16:28:09.063314+00:00",
+  "retrieved_at_utc": "2026-12-30T22:23:50.585915+00:00",
+  "collection_as_of_utc": "2026-12-30T22:23:41.709977+00:00",
   "timezone": "UTC; daily 00:00; weekly Monday 00:00",
   "requested_counts": {
     "4H": 1000,
@@ -22,15 +22,6 @@
   "ema200_minimum": 1000,
   "timeframes": {
     "4H": [
-      {
-        "open_time_utc": "2026-07-17T00:00:00+00:00",
-        "open_time_ms": 1784246400000,
-        "open": 63830.9,
-        "high": 64066.2,
-        "low": 63390.0,
-        "close": 63576.0,
-        "volume_base": 769.69885602
-      },
       {
         "open_time_utc": "2026-07-17T04:00:00+00:00",
         "open_time_ms": 1784260800000,
@@ -9021,6 +9012,15 @@
         "low": 48550.0,
         "close": 48891.0,
         "volume_base": 1123.38755711
+      },
+      {
+        "open_time_utc": "2026-12-30T16:00:00+00:00",
+        "open_time_ms": 1798646400000,
+        "open": 48890.9,
+        "high": 48959.8,
+        "low": 48190.6,
+        "close": 48411.4,
+        "volume_base": 484.25985798
       }
     ],
     "1D": [
